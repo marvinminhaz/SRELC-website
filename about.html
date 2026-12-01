@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About us - SRELC</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="logo">S<strong>RE</strong>LC<strong>.</strong></a>
+
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+
+        <nav class="nav-links">
+          <a href="about.html">About us</a>
+          <a href="membership.html">Membership</a>
+          <a href="news&events.html">News &amp; Events</a>
+          <a href="resources.html">Resources</a>
+          <button class="btn btn-light" data-open-modal>Become a member</button>
+        </nav>
+      </div>
+    </header>
+
+
+    <!--MAIN-->
+    <main>
+        <!--HERO-->
+        <section>
+        <!--ORGANIZATION-->
+        <div class="container sub-pg-title">
+            <span class="eyebrow-light">SERLC.</span>
+            <h2>About us</h2>
+        </div>
+        <div class="card">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis sit odio consequatur maiores veniam minus deleniti voluptatem error ullam illo nemo, repudiandae odit voluptatibus explicabo, beatae cumque at fugit a!</p>
+        </div>
+        <section>
+
+        </section>
+        <!--MANAGING COMMITTEE-->
+        <div class="container sub-pg-title">
+            <span class="eyebrow-light">SERLC.</span>
+            <h2>Managing Committee</h2>
+        </div>
+        <div class="card">
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere non nemo id, alias tempore cumque doloremque rerum. Ipsa nam praesentium rem delectus, obcaecati, dolorum quis, eaque nihil voluptate nulla amet.</p>
+        </div>
+        <section>
+
+        </section>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="#" class="logo-secondary">S<strong>RE</strong>LC<strong>.</strong> </a>
+          <p>Professional connections. Shared progress.<br>A nonprofit network for the property sector.</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="news&events.html">News &amp; Events</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Membership</h4>
+          <ul>
+            <li><button class="footer-btn" data-open-modal data-role="Advocate">For legal consultants</button></li>
+            <li><button class="footer-btn" data-open-modal data-role="Promoter / Investor">For promoters/investors</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><button class="footer-btn" data-open-modal>Contact us</button></li>
+            <li><button class="footer-btn" data-open-modal>Membership enquiries</button></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>&copy; 2026 The Society of Real Estate Legal Consultants . All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy policy</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- NATIVE MODAL FOR MEMBERSHIP ENQUIRIES -->
+    <dialog id="enquiry-modal" class="modal">
+      <div class="modal-header">
+        <h3>Membership Enquiry</h3>
+        <button class="close-btn" aria-label="Close modal">&times;</button>
+      </div>
+
+      <form id="enquiry-form" class="modal-form">
+        <label>Full Name
+          <input type="text" name="name" required placeholder="e.g. Ananya Sharma">
+        </label>
+
+        <label>Email
+          <input type="email" name="email" required placeholder="name@example.com">
+        </label>
+
+        <label>Membership Path
+          <select name="role" id="role-select">
+            <option value="Advocate">Advocate (Legal Professional)</option>
+            <option value="Promoter / Investor">Promoter / Investor (Industry Professional)</option>
+          </select>
+        </label>
+
+        <button type="submit" class="btn btn-primary">Submit enquiry</button>
+        <p id="form-status" class="form-status" hidden></p>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>

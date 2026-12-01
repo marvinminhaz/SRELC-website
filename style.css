@@ -152,6 +152,11 @@ p { color: var(--text-muted); margin-bottom: 24px; }
     color: var(--text-white);
 }
 
+.logo-secondary {
+    font-family: var(--font-serif); font-size: 1.4rem;
+    color: var(--text-muted);
+}
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -219,6 +224,13 @@ p { color: var(--text-muted); margin-bottom: 24px; }
 
 .cta-tags { font-size: 0.9rem; letter-spacing: 0.05em; color: #E8D5DC; }
 
+/*Know us*/
+.sub-pg-title {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
 /* Footer */
 .footer {
   padding: 64px 0 32px;

@@ -22,7 +22,7 @@
     - div - .hero-media
       - img - .arch-img
       - div - .caption-card
-## About
+## Know us
   - section - .container .grid-2
     - img - .rounded-img
     - div
