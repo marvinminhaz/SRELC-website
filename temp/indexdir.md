@@ -1,0 +1,139 @@
+# Header - .navbar
+  - Div - .container .nav-inner
+    - anchor - .logo
+      - button - .menu-toggle
+    - nav - .nav-links
+      - anchor 
+      - anchor
+      - anchor
+      - anchor
+      - button - .btn .btn-light
+
+# Main
+## Hero
+  - section - .container .grid-2
+  - div
+    - span - .eyebrow
+    - h2
+    - p
+    - div - .btn-group
+      - anchor - .btn .btn-primary
+      - anchor - .btn .btn-outline
+    - div - .hero-media
+      - img - .arch-img
+      - div - .caption-card
+## About
+  - section - .container .grid-2
+    - img - .rounded-img
+    - div
+      - span - .eyebrow
+      - h2
+      - p
+## Membership
+  - section - .section-alt
+    - div - .container
+      - div - .section-header
+        - span - .eyebrow
+        - h2
+        - p
+      - div - .grid-2 .stretch
+        - div - .card
+          - span - .eyebrow
+          - h2
+          - p
+      - div - .card
+        - span - .eyebrow
+        - h3
+        - p
+        - button - .text-link
+## News and Events
+  - section - .container .grid-2
+    - div
+      - span
+      - h2
+      - p
+    - div - .stack
+      - div - .card
+        - h3
+        - anchor - .text-link
+      - div - .card
+      - h3
+      - button - .text-link
+## Resources
+  - section - section-alt
+    - div - .container
+      - div - .section-header
+        - span - eyebrow
+        - h2
+      - div - .grid-3
+        - div - .card
+          - span - .eyebrow
+          - h3
+          - p
+          - anchor - .text-link
+        - div - .card
+          - span - .eyebrow
+          - h3
+          - p
+          - anchor - .text-link
+        - div - .card
+          - span - .eyebrow
+          - h3
+          - p
+          - anchor - .text-link
+## Call to Action
+  - section - .cta-banner
+    - div - .container .cta-banner
+      - div
+        - span - .eyebrow-light
+        - h2
+        - p
+        - button - .btn .btn-light
+      - div - .cta-tags
+        
+# Footer
+- div - .container .footer-grid
+  - div
+    - anchor - .logo
+    - p
+  - div
+    - h4
+    - ul
+      - li
+      - li
+      - li
+      - li
+  - div
+    - h4
+    - ul
+      - li - .footer-btn
+      - li - .footer-btn
+  - div
+    - h4
+    - ul
+      - li
+        - button - .footer-btn
+      - li
+        - button - .footer-btn
+      - li
+  - div - .container .footer-bottom
+    - span
+    - div - .footer-legal
+      - a
+      - a
+# CTA Dialog
+- dialog - .modal
+  - div - .modal-header
+    - h3
+    - button - .close-btn
+  - form - .modal-form
+    - label
+      - input
+    - label
+      - input
+    - label 
+      - select
+        - option
+        - option
+    - button - .btn .btn-primary
+    - p - .form-status
