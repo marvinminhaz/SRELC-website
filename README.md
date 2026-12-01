@@ -1,1 +1,1 @@
-**This site contains no proprietary information**
+**This codebase contains no proprietary information about the client**
